@@ -39,9 +39,6 @@ or individual libraries can be installed using
 
 Installing from PyPI
 =====================
-.. note:: This library is not available on PyPI yet. Install documentation is included
-   as a standard element. Stay tuned for PyPI availability!
-
 On supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from
 PyPI <https://pypi.org/project/circuitpython-ansi-escape-code/>`_.
 To install for current user:
@@ -62,7 +59,7 @@ To install in a virtual environment in your current project:
 
     mkdir project-name && cd project-name
     python3 -m venv .venv
-    source .env/bin/activate
+    source .venv/bin/activate
     pip3 install circuitpython-ansi-escape-code
 
 Installing to a Connected CircuitPython Device with Circup
